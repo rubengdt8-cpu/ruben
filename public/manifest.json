@@ -1,0 +1,14 @@
+{
+  "name": "GymTrack",
+  "short_name": "GymTrack",
+  "description": "Registro de entrenos, rutinas e IA para el gimnasio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#16161A",
+  "theme_color": "#16161A",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

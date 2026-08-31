@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>GymTrack</title>
+
+    <!-- PWA: permite "Añadir a pantalla de inicio" en iPhone/Android -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#16161A" />
+
+    <!-- Específico de iOS/Safari: pantalla completa, sin barra de Safari -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="GymTrack" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href="/icon-192.png" />
+
+    <!-- Tailwind vía CDN: así no hace falta configurar PostCSS para este proyecto pequeño -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body { margin: 0; background: #16161a; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
